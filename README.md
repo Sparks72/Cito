@@ -2,7 +2,7 @@
 
 **Swift and sure.** Cito sends a whole message, a picture or a small file as short bursts of sound, from one computer to another. One browser page does everything. There is nothing to install.
 
-**VERSION 0.12 – TEST PAGE** · by DJ0CU
+**VERSION 0.13 – TEST PAGE** · by DJ0CU
 
 ### [Open Cito](https://sparks72.github.io/Cito/)
 
@@ -35,7 +35,7 @@ One burst carries a message of about 3,000 letters. The page shows how long it w
 
 - Choose, drop or paste a picture or any small file. Pictures can be made smaller first.
 - They are sent in blocks, with a quarter of a second of silence between them. The receiver shows each one: **green** has arrived, **red** has failed, **yellow** has not come yet.
-- The picture builds up while it arrives, from coarse to fine.
+- The picture builds up while it arrives, from coarse to fine. Block 1 holds its name and the coarse picture, so it is sent again after block 3, and in long pictures after every tenth block. If the first one is lost, you still see the picture early.
 - **ASK FOR MISSING BLOCKS** sends a short request back. The sender then presses **SEND THE MISSING BLOCKS**, and only those are sent again.
 - If the other side cannot hear you, it can simply send everything again. The good blocks are kept and the gaps are filled.
 
