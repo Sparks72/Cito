@@ -2,7 +2,7 @@
 
 **Swift and sure.** Cito sends a whole message, a picture or a small file as short bursts of sound, from one computer to another. One browser page does everything. There is nothing to install.
 
-**VERSION 0.15 – TEST PAGE** · by DJ0CU
+**VERSION 0.16 – TEST PAGE** · by DJ0CU
 
 ### [Open Cito](https://sparks72.github.io/Cito/)
 
