@@ -2,7 +2,7 @@
 
 **Swift and sure.** Cito sends a whole message, a picture or a small file as short bursts of sound, from one computer to another. One browser page does everything. There is nothing to install.
 
-**VERSION 0.14 – TEST PAGE** · by DJ0CU
+**VERSION 0.15 – TEST PAGE** · by DJ0CU
 
 ### [Open Cito](https://sparks72.github.io/Cito/)
 
@@ -29,7 +29,7 @@ With a second PC, tablet or phone on the same page, the message appears there to
 | **SURE** | normal use | 5.2 s |
 | **EXTRA SURE** | a weak signal | 15 s |
 
-One burst carries a message of about 3,000 letters. The page shows how long it will take before you send.
+One burst carries a message of up to about 3,000 letters. A longer text goes out in several blocks by itself. You can read it while it arrives, a missing part is marked, and only that part is asked for again. The page shows how long it will take before you send.
 
 ## Pictures and files
 
