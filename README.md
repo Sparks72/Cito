@@ -74,6 +74,10 @@ Everything happens in your browser. Cito sends no text, picture or sound over th
 
 *Cito* is Latin for "swiftly".
 
+## Licence
+
+[MIT](LICENSE), © 2026 DJ0CU. You may use, change and pass on Cito, as long as the licence text stays with it.
+
 ## Credits
 
 The page contains the typeface Fira Sans (© The Mozilla Foundation and Telefonica S.A., [SIL Open Font License 1.1](https://openfontlicense.org)).
