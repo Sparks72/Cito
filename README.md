@@ -2,7 +2,7 @@
 
 **Swift and sure.** Cito sends a whole message, a picture or a small file as short bursts of sound, from one computer to another. One browser page does everything. There is nothing to install.
 
-**VERSION 0.17 – TEST PAGE** · by DJ0CU
+**VERSION 0.20 – TEST PAGE** · by DJ0CU
 
 ### [Open Cito](https://sparks72.github.io/Cito/)
 
@@ -10,7 +10,7 @@
 
 *A picture arriving: the two red blocks were lost, and the picture can already be seen. One button asks for the missing blocks.*
 
-> **Please note:** this is an experiment. So far it has been tried from loudspeaker to microphone and in simulations of a radio path. It has **not been tried on the air yet**. Do not rely on it for anything important.
+> **Please note:** this is an experiment. It has been tried from loudspeaker to microphone, in simulations of a radio path, and on 28 December 2026 by radio across a table: a QMX+ on a dummy load sent a full page and a picture to a (tr)uSDX beside it. It has **not been tried over a real distance yet**. Do not rely on it for anything important.
 
 ## Try it with one PC
 
@@ -58,6 +58,23 @@ An unreadable block is not thrown away. It is joined with its repeat, so two cop
 - The page remembers the switch. Left on, the page can answer by itself after you press START. On the air, keep to the rules for automatic transmissions in your country.
 - Both sides need version 0.17 or later.
 
+## With a QMX+
+
+Cito can send through a [QRP Labs QMX+](https://qrp-labs.com/qmxp) with nothing but its USB cable. It needs firmware with SSB (1_02 or later) and Chrome or Edge on a PC.
+
+1. Put the radio on a **dummy load** for the first tests, and set the frequency.
+2. Close every other program that uses the radio.
+3. Press **CONNECT THE QMX+** and choose the radio. Cito switches it to upper sideband.
+4. Turn **Drive to the radio** down low. Switch speech compression in the radio off.
+5. Press **TX ENABLE**, then **SEND**. Power and SWR are shown while it transmits.
+
+- Nothing is transmitted unless **TX ENABLE** is on. It is off each time you connect.
+- **STOP**, the Esc key, a high SWR or a pulled cable end the transmission. If the page itself stops, the radio goes back to receive after 5 seconds.
+- Disconnecting puts the old mode of the radio back.
+- With **AUTOMATIC R** and **TX ENABLE** both on, the radio transmits answers by itself.
+- Any SSB receiver can receive Cito: upper sideband, at least 2.7 kHz wide, noise reduction off, and tuned to within about 100 Hz.
+- You need an amateur radio licence. Keep to the band plan and the rules of your country.
+
 ## If something does not work
 
 | You see | What to do |
@@ -66,6 +83,8 @@ An unreadable block is not thrown away. It is joined with its repeat, so two cop
 | **Listening to the radio …** | Windows offered the radio's sound card as the microphone. Choose your microphone at the bottom of the page. |
 | **No R came** | Is AUTOMATIC R on at the other side? Can each of the two hear the other? |
 | **… does not get through** | The signal is too weak for this speed. Take the one the page names, or move the two closer together. |
+| **The port is in use** | Another program or browser tab has the QMX+. Close it and press the button again. |
+| **Press TX ENABLE first** | The QMX+ is connected, but sending is not allowed yet. |
 | **TOO LOUD** | Turn the sender down, or move the two further apart. |
 | **This device can send, but it cannot hear** | The browser gives no microphone to a page that is not on a secure address. Open Cito from the link above (https). |
 
