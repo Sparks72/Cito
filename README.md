@@ -2,7 +2,7 @@
 
 **Swift and sure.** Cito sends a whole message, a picture or a small file as short bursts of sound, from one computer to another. One browser page does everything. There is nothing to install.
 
-**VERSION 0.16 – TEST PAGE** · by DJ0CU
+**VERSION 0.17 – TEST PAGE** · by DJ0CU
 
 ### [Open Cito](https://sparks72.github.io/Cito/)
 
@@ -21,13 +21,16 @@
 
 With a second PC, tablet or phone on the same page, the message appears there too. Put the two about half a metre apart to begin with.
 
-## The three speeds
+## The four speeds
 
 | Button | For | One block of a picture takes |
 |---|---|---|
+| **FLASH** | a strong signal, devices close together | 1.5 s |
 | **SWIFT** | a good signal | 2.7 s |
 | **SURE** | normal use | 5.2 s |
 | **EXTRA SURE** | a weak signal | 15 s |
+
+FLASH needs a signal of about 16 dB, SWIFT 10 dB or less (measured in simulation). Versions before 0.17 cannot read FLASH.
 
 One burst carries a message of up to about 3,000 letters. A longer text goes out in several blocks by itself. You can read it while it arrives, a missing part is marked, and only that part is asked for again. The page shows how long it will take before you send.
 
@@ -39,12 +42,30 @@ One burst carries a message of up to about 3,000 letters. A longer text goes out
 - **ASK FOR MISSING BLOCKS** sends a short request back. The sender then presses **SEND THE MISSING BLOCKS**, and only those are sent again.
 - If the other side cannot hear you, it can simply send everything again. The good blocks are kept and the gaps are filled.
 
+## AUTOMATIC R
+
+In radio, "R" means "received". With this switch **on at both sides**, two stations finish a picture, a file or a text by themselves:
+
+1. The sender puts a short question behind its last block.
+2. The other side answers by itself: with a list of the missing blocks, or with **R** when everything is here and the checksum of the whole is right.
+3. The sender repeats only what is on the list and asks again, until the R comes.
+
+An unreadable block is not thrown away. It is joined with its repeat, so two copies that cannot be read alone can still give the correct block.
+
+- **STOP** ends it at any time. Without an answer the sender gives up by itself after three more questions.
+- Use it between **two** stations. Several stations answering at once would disturb each other.
+- With the switch **off**, Cito sends one way, to any number of stations. Nothing is answered automatically.
+- The page remembers the switch. Left on, the page can answer by itself after you press START. On the air, keep to the rules for automatic transmissions in your country.
+- Both sides need version 0.17 or later.
+
 ## If something does not work
 
 | You see | What to do |
 |---|---|
 | **No sound from …** | The microphone is silent. Is it switched on? Choose another one at the bottom of the page. |
 | **Listening to the radio …** | Windows offered the radio's sound card as the microphone. Choose your microphone at the bottom of the page. |
+| **No R came** | Is AUTOMATIC R on at the other side? Can each of the two hear the other? |
+| **… does not get through** | The signal is too weak for this speed. Take the one the page names, or move the two closer together. |
 | **TOO LOUD** | Turn the sender down, or move the two further apart. |
 | **This device can send, but it cannot hear** | The browser gives no microphone to a page that is not on a secure address. Open Cito from the link above (https). |
 
