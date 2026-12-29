@@ -2,7 +2,7 @@
 
 **Swift and sure.** Cito sends a whole message, a picture or a small file as short bursts of sound, from one computer to another. One browser page does everything. There is nothing to install.
 
-**VERSION 0.20 – TEST PAGE** · by DJ0CU
+**VERSION 0.21 – TEST PAGE** · by DJ0CU
 
 ### [Open Cito](https://sparks72.github.io/Cito/)
 
@@ -65,7 +65,7 @@ Cito can send through a [QRP Labs QMX+](https://qrp-labs.com/qmxp) with nothing 
 1. Put the radio on a **dummy load** for the first tests, and set the frequency.
 2. Close every other program that uses the radio.
 3. Press **CONNECT THE QMX+** and choose the radio. Cito switches it to upper sideband.
-4. Turn **Drive to the radio** down low. Switch speech compression in the radio off.
+4. Set **Drive to the radio**, just above SEND. Start at about 60 % and raise it until you have the power you want. Switch speech compression and CESSB in the radio off.
 5. Press **TX ENABLE**, then **SEND**. Power and SWR are shown while it transmits.
 
 - Nothing is transmitted unless **TX ENABLE** is on. It is off each time you connect.
@@ -84,6 +84,8 @@ Cito can send through a [QRP Labs QMX+](https://qrp-labs.com/qmxp) with nothing 
 | **No R came** | Is AUTOMATIC R on at the other side? Can each of the two hear the other? |
 | **… does not get through** | The signal is too weak for this speed. Take the one the page names, or move the two closer together. |
 | **The port is in use** | Another program or browser tab has the QMX+. Close it and press the button again. |
+| **NO POWER: the SWR protection** | The QMX+ has protected itself from a bad load. Check the load or antenna and its plug, then switch the radio off and on. |
+| **NO POWER came out** | The sound does not reach the radio. Raise the drive, and check in Windows that the sound output of the QMX+ is not muted and stands at 100. |
 | **Press TX ENABLE first** | The QMX+ is connected, but sending is not allowed yet. |
 | **TOO LOUD** | Turn the sender down, or move the two further apart. |
 | **This device can send, but it cannot hear** | The browser gives no microphone to a page that is not on a secure address. Open Cito from the link above (https). |
